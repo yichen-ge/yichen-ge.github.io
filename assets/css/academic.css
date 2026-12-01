@@ -41,7 +41,7 @@ a:focus-visible { outline: 2px solid var(--c-hover-border); outline-offset: 3px;
 .author-highlight { color: #000; }
 .page__content .publication-authors { margin: .4em 0; }
 .publication-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4em; margin-bottom: .3em; }
-.badge.journal { background-color: #5b738f; box-shadow: 0 4px 6px rgba(91,115,143,.28); }
+.badge.journal, .badge.conference { background-color: #5b738f; box-shadow: 0 4px 6px rgba(91,115,143,.28); }
 .page__content .publication-role { margin: .3em 0; font-size: .85em !important; opacity: .8; }
 .paper-box--text-only .paper-box-text { max-width: 100%; padding-left: 0; flex-basis: 100%; }
 .paper-box-image a { color: inherit; }
