@@ -45,6 +45,11 @@ a:focus-visible { outline: 2px solid var(--c-hover-border); outline-offset: 3px;
 .page__content .publication-role { margin: .3em 0; font-size: .85em !important; opacity: .8; }
 .paper-box--text-only .paper-box-text { max-width: 100%; padding-left: 0; flex-basis: 100%; }
 .paper-box-image a { color: inherit; }
+/* Keep publication figures independent of the text column's height. */
+.publication-card .paper-box-image { align-self: center; min-width: 0; }
+.publication-card .paper-box-image > div { display: block; position: relative; width: 100%; aspect-ratio: 8 / 5; }
+.publication-card .paper-box-image a { position: absolute; inset: 0; display: flex; align-items: center; width: 100%; overflow: hidden; background: #fff; box-shadow: 3px 3px 6px #888; }
+.publication-card .paper-box-image img { display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; box-shadow: none; }
 .site-footer { text-align: center; margin: 3em 0 1.5em; font-size: small; position: relative; }
 .site-footer .academic-footer { margin-top: .5em; }
 .site-footer .academic-footer span { display: block; }
@@ -61,7 +66,7 @@ a:focus-visible { outline: 2px solid var(--c-hover-border); outline-offset: 3px;
 }
 @media (max-width: 767px) {
   .paper-box .paper-box-image > div { width: 100%; max-width: 100%; }
-  .paper-box .paper-box-image img { max-width: 100%; height: auto; }
+  .paper-box .paper-box-image img { max-width: 100%; height: 100%; }
   .education-entry { gap: 16px; align-items: flex-start; }
   .education-logo { width: 72px; flex-basis: 72px; margin-top: 5px; }
   .education-logo img { height: 72px; }
