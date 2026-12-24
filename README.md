@@ -43,6 +43,33 @@ Use `data-paper-url`, `data-code-url`, and `data-project-url` for the **Paper**,
 **Code**, and **Project Page** buttons. Leave any attribute empty or omit it to
 hide that button. Links are updated automatically by the browser.
 
+### Publication badges
+
+Place one badge inside `.paper-box-image > div`. The text can be any label;
+no preset or extra CSS is required:
+
+```html
+<div class="badge">Technical Report</div>
+```
+
+Optional color presets are `poster`, `oral`, `journal`, `conference`,
+`preprint`, `spotlight`, `demo`, `workshop`, and `best-paper`:
+
+```html
+<div class="badge spotlight">Spotlight</div>
+```
+
+For a custom color, set `--badge-color` directly:
+
+```html
+<div class="badge" style="--badge-color: #487a64">Dataset</div>
+```
+
+Each example is an alternative. A badge without a preset uses the default
+blue-grey style. Presets are defined together in `assets/css/academic.css`.
+Keep the conference or journal name and year in the separate `.venue-card`
+element.
+
 ## Hosting
 
 Publish the repository root as static files on GitHub Pages. Keep `.nojekyll`

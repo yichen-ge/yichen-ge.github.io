@@ -41,7 +41,16 @@ a:focus-visible { outline: 2px solid var(--c-hover-border); outline-offset: 3px;
 .author-highlight { color: #000; }
 .page__content .publication-authors { margin: .4em 0; }
 .publication-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4em; margin-bottom: .3em; }
-.badge.journal, .badge.conference { background-color: #5b738f; box-shadow: 0 4px 6px rgba(91,115,143,.28); }
+/* Any label works by default; presets and inline colors are optional. */
+.publication-card .badge { background-color: var(--badge-color, #5b738f); box-shadow: 0 4px 6px rgba(26,54,84,.24); }
+.badge.poster { --badge-color: #356a9c; }
+.badge.oral { --badge-color: #d9810a; }
+.badge.journal, .badge.conference { --badge-color: #5b738f; }
+.badge.preprint { --badge-color: #697586; }
+.badge.spotlight { --badge-color: #2b7e7b; }
+.badge.demo { --badge-color: #487a64; }
+.badge.workshop { --badge-color: #76618d; }
+.badge.best-paper { --badge-color: #9c6b17; }
 .page__content .publication-role { margin: .3em 0; font-size: .85em !important; opacity: .8; }
 .paper-box--text-only .paper-box-text { max-width: 100%; padding-left: 0; flex-basis: 100%; }
 .paper-box-image a { color: inherit; }
